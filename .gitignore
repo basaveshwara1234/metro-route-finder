@@ -1,0 +1,7 @@
+# Compiled program
+metro_route_finder
+*.o
+
+# Editor and operating-system files
+.DS_Store
+.vscode/
