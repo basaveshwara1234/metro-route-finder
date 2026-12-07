@@ -1,22 +1,23 @@
 # AI Usage Log
 
-Record AI assistance used for this project. The assignment asks the group to note tools, key prompts, and what students changed or fixed themselves. Keep this log accurate and have every member add their own contributions.
+This log records AI assistance for the Bengaluru Metro Route Finder capstone. Student review, personal changes, and learning notes should be completed by the student accurately.
 
-## Entries from this Codex session
+## Student and tool
 
-| Tool | Key prompt / assistance | AI contribution | Student review or changes |
-|---|---|---|---|
-| OpenAI Codex | Asked to write a C Metro Route Finder; later requested Bengaluru Metro stations and upcoming-station output. | Drafted a graph and BFS route finder, then added Purple, Green, and Yellow line station sequences, interchange links, and upcoming-station display. | _Each team member: record what you personally checked, changed, or fixed._ |
-| OpenAI Codex | Asked to continue the project. | Prepared README documentation covering the problem, graph/BFS choice, operations and complexity, build/run instructions, and limitations. | _Record your review and any edits._ |
-| OpenAI Codex | Asked to make the project a web GUI. | Created `index.html` with station selectors and a browser-side adjacency-matrix/BFS route demo; documented how to run it locally. | _Each team member: compare web routes with the C program and record any fixes._ |
+- **Name:** Basaveshwara S
+- **USN:** IDS25AI022
+- **AI tool:** OpenAI Codex (ChatGPT)
+- **Date used:** 7 December 2026
 
-## Student contributions to complete
+## Prompts and AI-assisted changes
 
-For every member, add:
+- **Prompt summary:** Build a C Bengaluru Metro route finder, use a graph and BFS, show the upcoming stations, create a web interface, and prepare the capstone presentation.
+- **Changes drafted with AI assistance:** Implemented the route finder using a graph represented by an adjacency matrix and BFS; included Purple, Green, and Yellow line stations and interchange connections; displayed each upcoming station and line; prepared project documentation and a browser-based route demo; prepared an 8-slide presentation with a conclusion.
 
-- Name and USN
-- Tool used and date
-- Key prompt(s) you entered
-- Code or documentation you reviewed
-- What you changed or fixed yourself
-- What you learned and can explain in the viva
+## Student review and personal changes
+
+- **What I reviewed, changed, or fixed myself:** _Add the specific parts you personally checked or changed after reviewing the AI-assisted work._
+
+## Learning and viva preparation
+
+- **What I learned and can explain in a viva:** _After reviewing the project, describe the concepts you can explain, such as graph representation, BFS with a queue, visited and predecessor arrays, route reconstruction, and time and space complexity._
